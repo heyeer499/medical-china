@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>China Medical Tourism Platform | CMTP</title>
+    </script>
+    
+</head>
+<body class="bg-slate-50 font-sans text-slate-900">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <div class="flex items-center">
+                <span class="text-2xl font-bold text-blue-600">CMTP</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#why-china" class="hover:text-blue-600 font-medium">Why China</a>
+                <a href="#services" class="hover:text-blue-600 font-medium">Services</a>
+                <a href="#tcm" class="hover:text-blue-600 font-medium">TCM Wellness</a>
+                <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Register</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-blue-900 text-white py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6">World-Class Healthcare, <br><span class="text-blue-400">Wait-Free in China.</span></h1>
+            <p class="text-xl mb-10 max-w-2xl text-slate-300">Experience precision diagnostics, advanced TCM, and seamless medical concierge services with 30-day visa-free entry.</p>
+            <div class="flex space-x-4">
+                <a href="#services" class="bg-blue-600 px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition">Book Now</a>
+                <a href="#why-china" class="border border-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-blue-900 transition">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why China Section -->
+    <section id="why-china" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-16 italic text-slate-500">Why Choose China for Medical Tourism?</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100">
+                    <i class="fas fa-bolt text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Zero Waiting Time</h3>
+                    <p class="text-slate-600">Get your PET-CT or MRI results within 24-48 hours. No more month-long waitlists.</p>
+                </div>
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100">
+                    <i class="fas fa-passport text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">30-Day Visa-Free</h3>
+                    <p class="text-slate-600">Citizens of 50+ countries enjoy seamless entry for medical and wellness visits.</p>
+                </div>
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100">
+                    <i class="fas fa-hand-holding-dollar text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">80% Cost Saving</h3>
+                    <p class="text-slate-600">Premium healthcare services at a fraction of the cost in the US, EU, or Australia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-16">Health Screenings & Concierge Services</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow-sm text-left border border-slate-200">
+                    <h3 class="text-2xl font-bold mb-4 text-blue-600">Executive Health Checkups</h3>
+                    <p class="mb-6 text-slate-600">Full-body screening including early cancer detection and genomic testing in top-tier international departments.</p>
+                    <button class="text-blue-600 font-bold hover:underline">View Packages →</button>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-sm text-left border border-slate-200">
+                    <h3 class="text-2xl font-bold mb-4 text-blue-600">Bilingual Concierge</h3>
+                    <p class="mb-6 text-slate-600">Professional English-speaking staff for hospital navigation, medical translation, and 24/7 support.</p>
+                    <button class="text-blue-600 font-bold hover:underline">Meet Your Guide →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TCM Section -->
+    <section id="tcm" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">TCM Wellness & Rejuvenation</h2>
+                    <p class="text-lg text-slate-600 mb-6">Experience the healing power of Traditional Chinese Medicine. From acupuncture to holistic wellness retreats, we integrate ancient wisdom with modern recovery.</p>
+                    <ul class="space-y-3">
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Pain Management Therapy</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Holistic Sub-health Recovery</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Post-Surgery TCM Care</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 bg-blue-50 h-64 rounded-3xl flex items-center justify-center">
+                    <span class="text-slate-400 italic text-xl">Wellness & Healing imagery here</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Call to Action -->
+    <section class="py-20 bg-blue-600 text-white text-center">
+        <h2 class="text-3xl font-bold mb-8">Ready to Start Your Journey?</h2>
+        <p class="text-xl mb-10 opacity-90">Join CMTP today and get a personalized medical itinerary within 24 hours.</p>
+        <a href="#" class="bg-white text-blue-600 px-10 py-4 rounded-full font-bold text-lg hover:bg-slate-100 transition shadow-lg">Create Free Account</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="mb-4 text-white font-bold">China Medical Tourism Platform (CMTP)</p>
+            <p>&copy; 2026 CMTP. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
